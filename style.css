@@ -16,6 +16,9 @@ body {
     line-height: 1.6;
     color: #1f2d3d;
     background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 h1, h2, h3 {
@@ -28,6 +31,9 @@ a {
     color: #0071c2;
 }
 
+main{
+    flex: 1;
+}
 
 /* ---------- Header ---------- */
 header {
@@ -828,6 +834,7 @@ footer .copyright {
     margin: 40px auto;
     overflow: auto;
     text-align: center;
+    padding: 40px;
 }
 
 .weatherContainer{
