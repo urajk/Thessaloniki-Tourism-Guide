@@ -252,6 +252,11 @@ footer .copyright {
     color: #56664B;
 }
 
+#aboutUsFooter{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
 
 /* ===================== CONTACT US (contactUs.html) ===================== */
 #contactMain {
@@ -737,6 +742,12 @@ footer .copyright {
     margin: 40px auto;
 }
 
+#museumsFooter{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
 /* 2 x 2 grid with flexbox: each card is a bit less than half,
    so two fit in one line and the rest wrap to the next line */
 .museum-grid {
@@ -844,8 +855,13 @@ footer .copyright {
     margin: auto;
     border: 3px solid white;
     border-radius: 30px;
+    padding: 40px;
 }
 
+.weatherContainer h2, .weatherContainer p{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
 #weather p{
     font-weight: bold;
 }
@@ -854,6 +870,12 @@ footer .copyright {
     border-radius: 10px;
     width: 200px;
     height: 200px;
+}
+
+#weatherFooter{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
 }
 /* ===================== RESPONSIVE ===================== */
 
