@@ -3,10 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Guide | Thessaloniki Guide</title>
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
 <body>
-    
+
+    <!-- ===================== HEADER ===================== -->
+    <header>
+        <img src="images/logo.jpg" alt="Thessaloniki Guide logo" class="logo">
+        <div class="header-text">
+            <h1>Travel Guide</h1>
+            <p>A guide for tourists</p>
+        </div>
+    </header>
+
+    <!-- ===================== MENU ===================== -->
+    <nav>
+        <ul>
+            <li><a href="index.html"><span class="icon">&#127968;</span> Home</a></li>
+            <li><a href="attraction.html"><span class="icon">&#127963;</span> Attractions</a></li>
+            <li><a href="museums.html"><span class="icon">&#128444;</span> Museums</a></li>
+            <li><a href="weather.html"><span class="icon">&#127780;</span> Weather</a></li>
+            <li><a href="food.html"><span class="icon">&#127869;</span> Food</a></li>
+            <li><a href="entertainment.html"><span class="icon">&#127917;</span> Entertainment</a></li>
+            <li><a href="travelGuide.html" class="active"><span class="icon">&#129517;</span> Travel Guide</a></li>
+            <li><a href="photoGallery.html"><span class="icon">&#128247;</span> Gallery</a></li>
+            <li><a href="aboutUs.html"><span class="icon">&#128101;</span> About Us</a></li>
+            <li><a href="contactUs.html"><span class="icon">&#9993;</span> Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===================== MAIN ===================== -->
+    <main id="travelMain">
+
+        <!-- ---------- WAYS TO TRAVEL: flexbox boxes (like the Flex Example) ---------- -->
+        <div class="transport-container">
+
+            <article class="transport-box">
+                <span class="transport-icon">&#128647;</span>
+                <h2>Metro</h2>
+                <p>
+                    Line 1 runs under the city from the <strong>New Railway Station</strong> to <strong>Nea Elvetia</strong>,
+                    with stops at Venizelou, Agia Sofia and Sintrivani. Since August 2026 a new branch also goes
+                    to <strong>Kalamaria</strong> and <strong>Mikra</strong>.
+                </p>
+                <p class="info">Every 3&ndash;5 minutes</p>
+            </article>
+
+            <article class="transport-box">
+                <span class="transport-icon">&#128652;</span>
+                <h2>City Bus</h2>
+                <p>
+                    The blue buses of <strong>OASTH</strong> reach every part of the city and the suburbs.
+                    Buy a ThessTicket card at a kiosk or a ticket machine and tap it on the validator
+                    when you get on.
+                </p>
+                <p class="info">Ticket valid for 70 minutes</p>
+            </article>
+
+            <article class="transport-box">
+                <span class="transport-icon">&#128661;</span>
+                <h2>Taxi</h2>
+                <p>
+                    Taxis are easy to find at taxi stands, at the airport and at the railway station,
+                    or you can call one by phone or app. Always check that the meter is on when
+                    the trip starts.
+                </p>
+                <p class="info">Available 24 hours</p>
+            </article>
+
+        </div>
+
+        <!-- ---------- TICKETS: table (like the tabled form) ---------- -->
+        <section id="fares" class="card">
+            <h2>Tickets &amp; prices</h2>
+
+            <table class="fares-table">
+                <tr>
+                    <th>Ticket</th>
+                    <th>Price</th>
+                    <th>Valid for</th>
+                </tr>
+                <tr>
+                    <td>Metro, one trip</td>
+                    <td>&euro;0.60</td>
+                    <td>One journey</td>
+                </tr>
+                <tr>
+                    <td>City bus</td>
+                    <td>&euro;0.60</td>
+                    <td>70 minutes</td>
+                </tr>
+                <tr>
+                    <td>Suburban bus</td>
+                    <td>&euro;0.80</td>
+                    <td>70 minutes</td>
+                </tr>
+                <tr>
+                    <td>Airport buses &amp; Cultural Line 50</td>
+                    <td>&euro;2.00</td>
+                    <td>70 minutes</td>
+                </tr>
+                <tr>
+                    <td>Day ticket</td>
+                    <td>&euro;2.50</td>
+                    <td>24 hours</td>
+                </tr>
+                <tr>
+                    <td>10 + 1 tickets</td>
+                    <td>&euro;5.80</td>
+                    <td>11 trips</td>
+                </tr>
+            </table>
+
+            <p class="note">
+                Prices checked in December 2026. Students and seniors pay half price with a personal ThessCard.
+                Check <a href="https://oseth.com.gr/en/product-prices" target="_blank">oseth.com.gr</a> before your trip.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <p>What are you waiting for? Book a hotel!</p>
+        <p><a href="https://www.booking.com/city/gr/thessaloniki.el.html" target="_blank">Thessaloniki Hotels</a></p>
+        <p class="copyright"><small>&copy; 2026 Thessaloniki Tourism Guide</small></p>
+    </footer>
+
 </body>
 </html>

@@ -18,7 +18,7 @@ body {
     background-color: bisque;
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    height: 100%;
 }
 
 h1, h2, h3 {
@@ -32,12 +32,9 @@ a {
 }
 
 main{
-    flex: 1 0 auto;
+    flex: 1;
 }
 
-footer{
-    flex-shrink: 0;
-}
 /* ---------- Header ---------- */
 header {
     padding: 25px 20px;
@@ -256,6 +253,8 @@ footer .copyright {
 }
 
 #aboutUsFooter{
+    position: fixed;
+    bottom: 0;
     width: 100%;
 }
 
@@ -744,6 +743,8 @@ footer .copyright {
 }
 
 #museumsFooter{
+    position: fixed;
+    bottom: 0;
     width: 100%;
 }
 
@@ -872,7 +873,8 @@ footer .copyright {
 }
 
 #weatherFooter{
-    flex-shrink: 0;
+    position: fixed;
+    bottom: 0;
     width: 100%;
 }
 
@@ -936,7 +938,7 @@ footer .copyright {
     width: auto;
     margin: 0 8px 0 0;
     vertical-align: middle;
-    accent-color: #56664B;   /* green tick instead of the default blue */
+    accent-color: #56664B;   
     cursor: pointer;
 }
 #contactForm .agree label {
@@ -966,7 +968,116 @@ footer .copyright {
     transform: translateY(-2px);
 }
 
+/* ===================== TRAVEL GUIDE  ===================== */
+#travelMain {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
 
+/* ---------- Ways to travel: flexbox (Flex Example) ---------- */
+.transport-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.transport-box {
+    width: 31%;
+    margin-bottom: 30px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 2px solid #d9c7a8;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(41, 45, 50, 0.1);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* colour change on hover, like .box:hover in the Flex Example */
+.transport-box:hover {
+    background-color: #f7f1e6;
+    border-color: #56664B;
+}
+
+.transport-box .transport-icon {
+    display: block;
+    font-size: 2.5rem;
+}
+
+.transport-box h2 {
+    margin: 10px 0;
+    font-size: 1.4rem;
+}
+
+.transport-box p {
+    font-size: 0.92rem;
+}
+
+/* small green label at the bottom of each box */
+.transport-box .info {
+    display: inline-block;
+    margin: 5px 0 0;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #56664B;
+    border-radius: 20px;
+}
+
+/* ---------- Tickets table ---------- */
+#fares h2 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #292D32;
+}
+
+.fares-table {
+    width: 100%;
+    border-collapse: collapse;   /* one line between cells instead of two */
+}
+
+.fares-table th,
+.fares-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #d9c7a8;
+}
+
+.fares-table th {
+    color: #ffffff;
+    background-color: #56664B;
+}
+
+/* rounded corners on the first and last header cell */
+.fares-table th:first-child {
+    border-radius: 10px 0 0 0;
+}
+
+.fares-table th:last-child {
+    border-radius: 0 10px 0 0;
+}
+
+/* every second row a little darker, so lines are easy to follow */
+.fares-table tr:nth-child(even) td {
+    background-color: #f7f1e6;
+}
+
+.fares-table tr:hover td {
+    background-color: bisque;
+}
+
+/* the price column in bold */
+.fares-table td:nth-child(2) {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+#fares .note {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    font-style: italic;
+}
 
 /* ===================== RESPONSIVE ===================== */
 
@@ -984,6 +1095,9 @@ footer .copyright {
     .gallery-item img {
         height: 200px;
     }
+     #travelMain {
+        width: 95%;
+    }
 }
 
 /* Mobile: the two boxes go one under the other */
@@ -992,6 +1106,8 @@ footer .copyright {
         width: 100%;
         float: none;
     }
+
+    
 
     #homeMain #leftColumn {
         margin-bottom: 30px;
@@ -1103,6 +1219,10 @@ footer .copyright {
         display: block;
         margin: 0 auto 10px;
     }
+        /* travel guide: 1 box per line */
+    .transport-box {
+        width: 100%;
+    }
 }
 
 /* Small mobile */
@@ -1126,5 +1246,10 @@ footer .copyright {
 
     .card {
         padding: 20px;
+    }
+        .fares-table th,
+    .fares-table td {
+        padding: 10px 8px;
+        font-size: 0.85rem;
     }
 }
