@@ -1158,6 +1158,12 @@ footer .copyright {
     margin: 40px auto;
 }
 
+.foodFooter{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
 /* ---------- 6 plates: rotating 3D ring (hexagon) ---------- */
 #platesSection {
     margin-bottom: 50px;
