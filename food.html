@@ -3,10 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food | Thessaloniki Guide</title>
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
 <body>
-    
+
+    <!-- ===================== HEADER ===================== -->
+    <header>
+        <img src="images/logo.jpg" alt="Thessaloniki Guide logo" class="logo">
+        <div class="header-text">
+            <h1>Food</h1>
+            <p>A guide for tourists</p>
+        </div>
+    </header>
+
+    <!-- ===================== MENU ===================== -->
+    <nav>
+        <ul>
+            <li><a href="index.html"><span class="icon">&#127968;</span> Home</a></li>
+            <li><a href="attraction.html"><span class="icon">&#127963;</span> Attractions</a></li>
+            <li><a href="museums.html"><span class="icon">&#128444;</span> Museums</a></li>
+            <li><a href="weather.html"><span class="icon">&#127780;</span> Weather</a></li>
+            <li><a href="food.html" class="active"><span class="icon">&#127869;</span> Food</a></li>
+            <li><a href="entertainment.html"><span class="icon">&#127917;</span> Entertainment</a></li>
+            <li><a href="travelGuide.html"><span class="icon">&#129517;</span> Travel Guide</a></li>
+            <li><a href="photoGallery.html"><span class="icon">&#128247;</span> Gallery</a></li>
+            <li><a href="aboutUs.html"><span class="icon">&#128101;</span> About Us</a></li>
+            <li><a href="contactUs.html"><span class="icon">&#9993;</span> Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===================== MAIN ===================== -->
+    <main id="foodMain">
+
+        <!-- ---------- 6 PLATES: rotating 3D ring ---------- -->
+        <section id="platesSection">
+            <h2 class="plates-title">Six plates you must try</h2>
+
+            <!-- the stage gives the 3D depth (perspective) -->
+            <div class="plate-stage">
+                <!-- the ring turns; the 6 plates stand around it like a hexagon -->
+                <div class="plate-ring">
+
+                    <div class="plate">
+                        <img src="images/food/bougatsa.jpg" alt="Bougatsa">
+                        <span class="plate-name">Bougatsa</span>
+                    </div>
+
+                    <div class="plate">
+                        <img src="images/food/koulouri.jpeg" alt="Koulouri">
+                        <span class="plate-name">Koulouri</span>
+                    </div>
+
+                    <div class="plate">
+                        <img src="images/food/fish.jfif" alt="Fish">
+                        <span class="plate-name">Trigona</span>
+                    </div>
+
+                    <div class="plate">
+                        <img src="images/food/mezes.jfif" alt="Mezedes">
+                        <span class="plate-name">Mezedes</span>
+                    </div>
+
+                    <div class="plate">
+                        <img src="images/food/gyros.jpg" alt="Gyros">
+                        <span class="plate-name">Gyros</span>
+                    </div>
+
+                    <div class="plate">
+                        <img src="images/food/loukoumades.webp" alt="Loukoumades">
+                        <span class="plate-name">Loukoumades</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <p class="plates-hint">Move your mouse over the plates to stop them.</p>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <p>What are you waiting for? Book a hotel!</p>
+        <p><a href="https://www.booking.com/city/gr/thessaloniki.el.html" target="_blank">Thessaloniki Hotels</a></p>
+        <p class="copyright"><small>&copy; 2026 Thessaloniki Tourism Guide</small></p>
+    </footer>
+
 </body>
 </html>
