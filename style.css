@@ -915,16 +915,7 @@ footer .copyright {
     cursor: pointer;
 }
 
-/* country list box: space between the countries */
-#contactForm select[size] option {
-    padding: 6px 4px;
-}
 
-/* the chosen country */
-#contactForm select[size] option:checked {
-    background-color: #56664B;
-    color: #ffffff;
-}
 
 /* the message box can only get taller, not wider */
 #contactForm textarea {
