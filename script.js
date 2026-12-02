@@ -1,3 +1,6 @@
+
+// ===================== WEATHER =====================
+
 async function getWeatherData() {
     const geoUrl = 'https://geocoding-api.open-meteo.com/v1/search?name=Thessaloniki';
     const response = await fetch(geoUrl);
@@ -54,3 +57,25 @@ const weatherCodeMap = {
 };
 
 getWeatherData();
+
+// ===================== TRAVEL GUIDE: show / hide the map =====================
+
+const mapElem = document.querySelector("#cityMap");      // the map box
+const mapButton = document.querySelector("#mapButton");  // the button
+
+if (mapButton) {
+ 
+  mapButton.addEventListener("click", showHide);
+}
+
+function showHide() {
+  if (mapElem.classList[0] === "map-fade-in") {
+    mapElem.classList.remove("map-fade-in");
+    mapElem.classList.add("map-fade-out");
+    mapButton.textContent = "\u{1F5FA} Show the map";
+  } else {
+    mapElem.classList.remove("map-fade-out");
+    mapElem.classList.add("map-fade-in");
+    mapButton.textContent = "\u{1F5FA} Hide the map";
+  }
+}

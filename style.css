@@ -1079,6 +1079,81 @@ footer .copyright {
     font-style: italic;
 }
 
+/* ---------- Map ---------- */
+#mapArea {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#mapButton {
+    padding: 14px 35px;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #56664B;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#mapButton:hover {
+    background-color: #292D32;
+    transform: translateY(-2px);
+}
+
+/*hidden at first */
+#cityMap {
+    margin-top: 25px;
+    opacity: 0;
+    display: none;
+}
+
+#cityMap img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 6px solid #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(41, 45, 50, 0.2);
+}
+
+/* classes that the JavaScript adds and removes */
+#cityMap.map-fade-in {
+    display: block;
+    animation: map-fade-in 0.7s ease-in forwards;
+}
+
+#cityMap.map-fade-out {
+    animation: map-fade-out 0.7s ease-out forwards;
+}
+
+/* the animations */
+@keyframes map-fade-in {
+    0% {
+        opacity: 0;
+        display: none;
+    }
+
+    100% {
+        opacity: 1;
+        display: block;
+    }
+}
+
+@keyframes map-fade-out {
+    0% {
+        opacity: 1;
+        display: block;
+    }
+
+    100% {
+        opacity: 0;
+        display: none;
+    }
+}
+
 /* ===================== RESPONSIVE ===================== */
 
 /* Tablet */
