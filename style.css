@@ -18,7 +18,7 @@ body {
     background-color: bisque;
     display: flex;
     flex-direction: column;
-    height: 100%;
+    min-height: 100vh;
 }
 
 h1, h2, h3 {
@@ -32,9 +32,12 @@ a {
 }
 
 main{
-    flex: 1;
+    flex: 1 0 auto;
 }
 
+footer{
+    flex-shrink: 0;
+}
 /* ---------- Header ---------- */
 header {
     padding: 25px 20px;
@@ -253,8 +256,6 @@ footer .copyright {
 }
 
 #aboutUsFooter{
-    position: fixed;
-    bottom: 0;
     width: 100%;
 }
 
@@ -743,8 +744,6 @@ footer .copyright {
 }
 
 #museumsFooter{
-    position: fixed;
-    bottom: 0;
     width: 100%;
 }
 
@@ -873,8 +872,7 @@ footer .copyright {
 }
 
 #weatherFooter{
-    position: fixed;
-    bottom: 0;
+    flex-shrink: 0;
     width: 100%;
 }
 
