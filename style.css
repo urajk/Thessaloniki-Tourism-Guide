@@ -934,11 +934,13 @@ footer .copyright {
 
 /* checkbox and its text on the same line */
 #contactForm .agree input[type="checkbox"] {
-    margin-right: 8px;
+    display: inline;
+    width: auto;
+    margin: 0 8px 0 0;
+    vertical-align: middle;
     accent-color: #56664B;   /* green tick instead of the default blue */
     cursor: pointer;
 }
-
 #contactForm .agree label {
     display: inline;
     margin: 0;
