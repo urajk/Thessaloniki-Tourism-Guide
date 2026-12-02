@@ -35,6 +35,9 @@ main{
     flex: 1;
 }
 
+footer{
+    flex-shrink: 0;
+}
 /* ---------- Header ---------- */
 header {
     padding: 25px 20px;
@@ -253,8 +256,6 @@ footer .copyright {
 }
 
 #aboutUsFooter{
-    position: fixed;
-    bottom: 0;
     width: 100%;
 }
 
@@ -743,8 +744,6 @@ footer .copyright {
 }
 
 #museumsFooter{
-    position: fixed;
-    bottom: 0;
     width: 100%;
 }
 
@@ -873,8 +872,6 @@ footer .copyright {
 }
 
 #weatherFooter{
-    position: fixed;
-    bottom: 0;
     width: 100%;
 }
 
