@@ -1273,30 +1273,6 @@ footer .copyright {
     }
 }
 
-/* the ring stops on each plate, then turns 60deg to the next one */
-@keyframes turnPlates {
-    0%, 3% {
-        transform: rotateX(-8deg) rotateY(0deg);
-    }
-    14.67%, 19.67% {
-        transform: rotateX(-8deg) rotateY(-60deg);
-    }
-    31.33%, 36.33% {
-        transform: rotateX(-8deg) rotateY(-120deg);
-    }
-    48%, 53% {
-        transform: rotateX(-8deg) rotateY(-180deg);
-    }
-    64.67%, 69.67% {
-        transform: rotateX(-8deg) rotateY(-240deg);
-    }
-    81.33%, 86.33% {
-        transform: rotateX(-8deg) rotateY(-300deg);
-    }
-    98%, 100% {
-        transform: rotateX(-8deg) rotateY(-360deg);
-    }
-}
 
 /* ===================== RESPONSIVE ===================== */
 
