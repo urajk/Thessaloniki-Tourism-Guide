@@ -877,6 +877,106 @@ footer .copyright {
     bottom: 0;
     width: 100%;
 }
+
+/* ---------- Contact us---------- */
+/* every field sits in its own div, with space under it */
+#contactForm form div {
+    margin-bottom: 20px;
+}
+
+#contactForm form div:last-child {
+    margin-bottom: 0;
+}
+
+#contactForm label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* text fields, country list and message box look the same */
+#contactForm input[type="text"],
+#contactForm input[type="email"],
+#contactForm select,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 0.95rem;
+    color: #292D32;
+    background-color: #fdfaf4;
+    border: 2px solid #d9c7a8;
+    border-radius: 10px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+#contactForm select {
+    cursor: pointer;
+}
+
+/* country list box: space between the countries */
+#contactForm select[size] option {
+    padding: 6px 4px;
+}
+
+/* the chosen country */
+#contactForm select[size] option:checked {
+    background-color: #56664B;
+    color: #ffffff;
+}
+
+/* the message box can only get taller, not wider */
+#contactForm textarea {
+    resize: vertical;
+}
+
+/* green border when you click inside a field */
+#contactForm input[type="text"]:focus,
+#contactForm input[type="email"]:focus,
+#contactForm select:focus,
+#contactForm textarea:focus {
+    outline: none;
+    border-color: #56664B;
+    background-color: #ffffff;
+}
+
+/* checkbox and its text on the same line */
+#contactForm .agree input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #56664B;   /* green tick instead of the default blue */
+    cursor: pointer;
+}
+
+#contactForm .agree label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+/* send button */
+#contactForm input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #56664B;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#contactForm input[type="submit"]:hover {
+    background-color: #292D32;
+    transform: translateY(-2px);
+}
+
+
+
 /* ===================== RESPONSIVE ===================== */
 
 /* Tablet */

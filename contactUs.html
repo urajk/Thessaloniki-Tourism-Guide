@@ -3,37 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Thessaloniki Guide</title>
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
 <body>
-<div>
 
-    <h1>Contact Us</h1>
-
-    <p>
-      Have a question about Thessaloniki, a place we should add to the guide, or
-      a correction to suggest? Send us a message and we will reply as soon as we can.
-    </p>
-
-</div>
-    
-<div>
-
-  <h2>Send us a message</h2>
-
-  <ul >
-        <li>Email: <a href="mailto:thessalonikiguide@randommail.com">thessalonikiguide@randommail.com</a></li>
-        <li> Telephone: +30 2310 123456</li>
-        
-        
-   </ul>
-      <div>
-            We reply within a few days.
+    <!-- ===================== HEADER ===================== -->
+    <header>
+        <img src="images/logo.jpg" alt="Thessaloniki Guide logo" class="logo">
+        <div class="header-text">
+            <h1>Contact Us</h1>
+            <p>A guide for tourists</p>
         </div>
+    </header>
 
+    <!-- ===================== MENU ===================== -->
+    <nav>
+        <ul>
+            <li><a href="index.html"><span class="icon">&#127968;</span> Home</a></li>
+            <li><a href="attraction.html"><span class="icon">&#127963;</span> Attractions</a></li>
+            <li><a href="museums.html"><span class="icon">&#128444;</span> Museums</a></li>
+            <li><a href="weather.html"><span class="icon">&#127780;</span> Weather</a></li>
+            <li><a href="food.html"><span class="icon">&#127869;</span> Food</a></li>
+            <li><a href="entertainment.html"><span class="icon">&#127917;</span> Entertainment</a></li>
+            <li><a href="travelGuide.html"><span class="icon">&#129517;</span> Travel Guide</a></li>
+            <li><a href="photoGallery.html"><span class="icon">&#128247;</span> Gallery</a></li>
+            <li><a href="aboutUs.html"><span class="icon">&#128101;</span> About Us</a></li>
+            <li><a href="contactUs.html" class="active"><span class="icon">&#9993;</span> Contact</a></li>
+        </ul>
+    </nav>
 
-</div>
+    <!-- ===================== MAIN ===================== -->
+    <main id="contactMain">
+
+        <!-- ---------- LEFT: contact details ---------- -->
+        <section id="contactInfo" class="card">
+            <h2>Get in touch</h2>
+            <p>
+                Have a question about Thessaloniki, a place we should add to the guide, or
+                a correction to suggest? Send us a message and we will reply as soon as we can.
+            </p>
+
+            <ul class="details">
+                <li>
+                    <span class="label">Email</span>
+                    <a href="mailto:thessalonikiguide@randommail.com">thessalonikiguide@randommail.com</a>
+                </li>
+                <li>
+                    <span class="label">Telephone</span>
+                    <a href="tel:+302310123456">+30 2310 123456</a>
+                </li>
+            </ul>
+
+            <p class="note">We reply within a few days.</p>
+        </section>
+
+        <!-- ---------- RIGHT: message form ---------- -->
+        <section id="contactForm" class="card">
+            <h2>Send us a message</h2>
+
+            <form action="#" method="post">
+
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Please insert your name">
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+
+                <div>
+                    <label for="country">Country:</label>
+                    <select id="country" name="country" size="5" required>
+                        <option value="greece">Greece</option>
+                        <option value="cyprus">Cyprus</option>
+                        <option value="italy">Italy</option>
+                        <option value="germany">Germany</option>
+                        <option value="france">France</option>
+                        <option value="spain">Spain</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="bulgaria">Bulgaria</option>
+                        <option value="turkey">Turkey</option>
+                        <option value="usa">United States</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Write your message here..."></textarea>
+                </div>
+
+                <div class="agree">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">I agree with the terms and conditions</label>
+                </div>
+
+                <div>
+                    <input type="submit" value="Send message">
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <p>What are you waiting for? Book a hotel!</p>
+        <p><a href="https://www.booking.com/city/gr/thessaloniki.el.html" target="_blank">Thessaloniki Hotels</a></p>
+        <p class="copyright"><small>&copy; 2026 Thessaloniki Tourism Guide</small></p>
+    </footer>
 
 </body>
 </html>
