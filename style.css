@@ -111,14 +111,13 @@ nav ul li a:hover {
     background-color: rgba(255, 255, 255, 0.15);
 }
 
-/* the page you are on gets the white rounded outline */
 nav ul li a.active {
     border-color: #ffffff;
     background-color: rgba(255, 255, 255, 0.1);
 }
 
 
-/* ---------- Cards (rounded boxes, used on many pages) ---------- */
+/* ---------- Cards ---------- */
 .card {
     padding: 25px 30px;
     background-color: #ffffff;
@@ -188,7 +187,7 @@ footer .copyright {
     background: url("images/city.jpg") center / cover no-repeat;
     filter: blur(3px);
 }
-/* two columns: each one holds a photo and a card */
+
 #homeMain .column {
     width: 47%;
 }
@@ -201,7 +200,6 @@ footer .copyright {
     float: right;
 }
 
-/* photos placed diagonally: top-left and bottom-right */
 .photo {
     display: block;
     width: 100%;
@@ -226,7 +224,7 @@ footer .copyright {
     margin: 40px auto;
 }
 
-/* one box, centered with margin auto */
+
 #aboutBox {
     max-width: 800px;
     margin: 0 auto;
@@ -238,12 +236,11 @@ footer .copyright {
     font-size: 1.8rem;
 }
 
-/* first paragraph a little bigger */
 #aboutBox .intro {
     font-size: 1.1rem;
 }
 
-/* the motto stands out */
+
 #aboutBox .highlight {
     margin: 25px 0;
     padding: 14px 18px;
@@ -256,7 +253,6 @@ footer .copyright {
     border-radius: 8px;
 }
 
-/* last line: big, green, centered */
 #aboutBox .closing {
     margin-bottom: 0;
     text-align: center;
@@ -288,7 +284,6 @@ footer .copyright {
     float: right;
 }
 
-/* email and telephone as small boxes */
 #contactInfo .details {
     margin: 20px 0;
     padding: 0;
@@ -350,12 +345,10 @@ footer .copyright {
     transition: border-color 0.3s, background-color 0.3s;
 }
 
-/* the user can only make the text area taller, not wider */
 #contactForm textarea {
     resize: vertical;
 }
 
-/* green border when you click inside a field */
 #contactForm input:focus,
 #contactForm textarea:focus {
     outline: none;
@@ -386,14 +379,13 @@ footer .copyright {
 
 
 /* ===================== PHOTO GALLERY (photoGallery.html) ===================== */
-/* wider than the other pages */
+
 #galleryMain {
     width: 95%;
     max-width: 1400px;
     margin: 40px auto;
 }
 
-/* one row = one category with 3 photos */
 .gallery-row {
     overflow: auto;
     margin-bottom: 40px;
@@ -415,14 +407,12 @@ footer .copyright {
     border-left: 6px solid #56664B;
 }
 
-/* 3 photos side by side: 31.33% + 1% margin on each side = 33.33% */
 .gallery-item {
     float: left;
     width: 31.33%;
     margin: 0 1% 15px;
 }
 
-/* the frame hides the part of the photo that grows on hover */
 .gallery-item img {
     display: block;
     width: 100%;
@@ -453,7 +443,6 @@ footer .copyright {
     margin: 40px auto;
 }
 
-/* short text at the top of the page */
 .page-intro {
     max-width: 750px;
     margin: 0 auto 40px;
@@ -462,9 +451,6 @@ footer .copyright {
     font-style: italic;
 }
 
-/* one row = text on the left, photo on the right */
-/* padding = free space inside the row, so the hover lift/zoom
-   does not go outside it and cause a scrollbar */
 .attraction {
     overflow: auto;
     margin-bottom: 25px;
@@ -497,7 +483,6 @@ footer .copyright {
     transform: scale(1.03);
 }
 
-/* zigzag: every 2nd row (2, 4) swaps sides - photo left, text right */
 .attraction:nth-of-type(even) .attraction-text {
     float: right;
 }
@@ -506,7 +491,6 @@ footer .copyright {
     float: left;
 }
 
-/* round number in the top-right corner of the box */
 .attraction-text .number {
     position: absolute;
     top: 20px;
@@ -522,7 +506,6 @@ footer .copyright {
     border-radius: 50%;
 }
 
-/* leave space so the title does not go under the number */
 .attraction-text h2 {
     padding-right: 50px;
 }
@@ -543,7 +526,6 @@ footer .copyright {
     overflow: auto;
 }
 
-/* ---------- Left sidebar: events ---------- */
 #events {
     float: left;
     width: 32%;
@@ -559,7 +541,6 @@ footer .copyright {
     font-size: 1.4rem;
 }
 
-/* each event: white box with a green line on the left */
 .event {
     margin-bottom: 15px;
     padding: 15px;
@@ -577,7 +558,6 @@ footer .copyright {
     transform: translateX(6px);
 }
 
-/* small green label with the month */
 .event .month {
     display: inline-block;
     padding: 2px 10px;
@@ -606,7 +586,6 @@ footer .copyright {
     width: 64%;
 }
 
-/* one article = text on the left, photo on the right */
 .ent-article {
     overflow: auto;
     margin-bottom: 25px;
@@ -622,7 +601,6 @@ footer .copyright {
     margin-bottom: 0;
 }
 
-/* no movement on hover here, only colour, so no scrollbars appear */
 .ent-article:hover {
     border-color: #56664B;
     box-shadow: 0 8px 18px rgba(41, 45, 50, 0.2);
@@ -652,19 +630,14 @@ footer .copyright {
 }
 
 
-/* ===================== ENTERTAINMENT - HOVER VERSION (entertainment-hover.html) ===================== */
-/* Each row has 3 layers placed on top of each other with position: absolute:
-   1. the text (hidden at first)   2. the dashed hint on the right   3. the photo
-   On hover the photo moves from left: 0 to left: 52% (like the moving ball example)
-   and the text fades in where the photo was. */
+/* ===================== ENTERTAINMENT (entertainment-hover.html) ===================== */
 
 .flip-row {
-    position: relative;     /* the absolute children are placed inside this row */
+    position: relative;    
     height: 320px;
     margin-bottom: 30px;
 }
 
-/* 1. the text: on the left, invisible at first */
 .flip-row .flip-text {
     position: absolute;
     top: 0;
@@ -681,7 +654,6 @@ footer .copyright {
     border-bottom: 3px solid #292D32;
 }
 
-/* 2. the empty right side: dashed box with a small hint */
 .flip-row .flip-hint {
     position: absolute;
     top: 0;
@@ -697,7 +669,6 @@ footer .copyright {
     transition: opacity 0.3s;
 }
 
-/* 3. the photo: on the left, above everything else */
 .flip-row .flip-photo {
     position: absolute;
     top: 0;
@@ -718,7 +689,6 @@ footer .copyright {
     box-shadow: 0 4px 12px rgba(41, 45, 50, 0.2);
 }
 
-/* title written on the photo, so you know what it is before hovering */
 .flip-row .flip-label {
     position: absolute;
     bottom: 20px;
@@ -739,7 +709,7 @@ footer .copyright {
 
 .flip-row:hover .flip-text {
     opacity: 1;
-    transition-delay: 0.2s;   /* text appears when the photo has started moving */
+    transition-delay: 0.2s;  
 }
 
 .flip-row:hover .flip-hint {
@@ -758,8 +728,7 @@ footer .copyright {
     width: 100%;
 }
 
-/* 2 x 2 grid with flexbox: each card is a bit less than half,
-   so two fit in one line and the rest wrap to the next line */
+
 .museum-grid {
     display: flex;
     flex-wrap: wrap;
@@ -767,25 +736,21 @@ footer .copyright {
     gap: 30px;
 }
 
-/* ---------- Flip card ----------
-   .flip-card  = the space on the page (gives the 3D depth)
-   .flip-inner = turns around on hover
-   .flip-front and .flip-back = the two sides, one on top of the other */
+/* ---------- Flip card ---------- */
 .flip-card {
-    flex: 0 0 calc(50% - 15px);   /* half the width minus half the gap */
+    flex: 0 0 calc(50% - 15px);  
     height: 340px;
-    perspective: 1000px;          /* makes the turn look 3D */
+    perspective: 1000px;         
 }
 
 .flip-inner {
     position: relative;
     width: 100%;
     height: 100%;
-    transition: transform 0.8s;
-    transform-style: preserve-3d;   /* keep the two sides in 3D */
+    transition: transform 1.5s;
+    transform-style: preserve-3d; 
 }
 
-/* on hover the card turns 180 degrees around the vertical axis */
 .flip-card:hover .flip-inner {
     transform: rotateY(180deg);
 }
@@ -799,12 +764,11 @@ footer .copyright {
     height: 100%;
     border-radius: 20px;
     overflow: hidden;
-    backface-visibility: hidden;          /* hide the side that faces away */
-    -webkit-backface-visibility: hidden;  /* same, for Safari */
+    backface-visibility: hidden;
+    
     box-shadow: 0 4px 12px rgba(41, 45, 50, 0.2);
 }
 
-/* front side: the photo */
 .flip-front img {
     display: block;
     width: 100%;
@@ -825,7 +789,6 @@ footer .copyright {
     border-radius: 30px;
 }
 
-/* back side: already turned around, so it faces us after the flip */
 .flip-back {
     padding: 35px;
     color: #ffffff;
@@ -887,7 +850,6 @@ footer .copyright {
 }
 
 /* ---------- Contact us---------- */
-/* every field sits in its own div, with space under it */
 #contactForm form div {
     margin-bottom: 20px;
 }
@@ -903,7 +865,6 @@ footer .copyright {
     font-size: 0.9rem;
 }
 
-/* text fields, country list and message box look the same */
 #contactForm input[type="text"],
 #contactForm input[type="email"],
 #contactForm select,
@@ -923,14 +884,10 @@ footer .copyright {
     cursor: pointer;
 }
 
-
-
-/* the message box can only get taller, not wider */
 #contactForm textarea {
     resize: vertical;
 }
 
-/* green border when you click inside a field */
 #contactForm input[type="text"]:focus,
 #contactForm input[type="email"]:focus,
 #contactForm select:focus,
@@ -940,7 +897,6 @@ footer .copyright {
     background-color: #ffffff;
 }
 
-/* checkbox and its text on the same line */
 #contactForm .agree input[type="checkbox"] {
     display: inline;
     width: auto;
@@ -956,7 +912,6 @@ footer .copyright {
     cursor: pointer;
 }
 
-/* send button */
 #contactForm input[type="submit"] {
     width: 100%;
     padding: 14px;
@@ -983,7 +938,6 @@ footer .copyright {
     margin: 40px auto;
 }
 
-/* ---------- Ways to travel: flexbox (Flex Example) ---------- */
 .transport-container {
     display: flex;
     flex-wrap: wrap;
@@ -1001,7 +955,6 @@ footer .copyright {
     transition: background-color 0.3s, border-color 0.3s;
 }
 
-/* colour change on hover, like .box:hover in the Flex Example */
 .transport-box:hover {
     background-color: #f7f1e6;
     border-color: #56664B;
@@ -1021,7 +974,6 @@ footer .copyright {
     font-size: 0.92rem;
 }
 
-/* small green label at the bottom of each box */
 .transport-box .info {
     display: inline-block;
     margin: 5px 0 0;
@@ -1042,7 +994,7 @@ footer .copyright {
 
 .fares-table {
     width: 100%;
-    border-collapse: collapse;   /* one line between cells instead of two */
+    border-collapse: collapse;
 }
 
 .fares-table th,
@@ -1057,7 +1009,6 @@ footer .copyright {
     background-color: #56664B;
 }
 
-/* rounded corners on the first and last header cell */
 .fares-table th:first-child {
     border-radius: 10px 0 0 0;
 }
@@ -1066,7 +1017,6 @@ footer .copyright {
     border-radius: 0 10px 0 0;
 }
 
-/* every second row a little darker, so lines are easy to follow */
 .fares-table tr:nth-child(even) td {
     background-color: #f7f1e6;
 }
@@ -1111,7 +1061,6 @@ footer .copyright {
     transform: translateY(-2px);
 }
 
-/*hidden at first */
 #cityMap {
     margin-top: 25px;
     opacity: 0;
@@ -1127,7 +1076,6 @@ footer .copyright {
     box-shadow: 0 4px 12px rgba(41, 45, 50, 0.2);
 }
 
-/* classes that the JavaScript adds and removes */
 #cityMap.map-fade-in {
     display: block;
     animation: map-fade-in 0.7s ease-in forwards;
@@ -1137,7 +1085,6 @@ footer .copyright {
     animation: map-fade-out 0.7s ease-out forwards;
 }
 
-/* the animations */
 @keyframes map-fade-in {
     0% {
         opacity: 0;
@@ -1175,7 +1122,6 @@ footer .copyright {
     width: 100%;
 }
 
-/* ---------- 6 plates: rotating 3D ring (hexagon) ---------- */
 #platesSection {
     margin-bottom: 50px;
     text-align: center;
@@ -1186,45 +1132,38 @@ footer .copyright {
     font-size: 1.8rem;
 }
 
-/* the stage: gives the 3D depth, like .flip-card on the Museums page */
 .plate-stage {
     position: relative;
     height: 300px;
     perspective: 1000px;
 }
 
-/* the ring: sits in the middle of the stage and turns around */
 .plate-ring {
     position: absolute;
     top: 50%;
     left: 50%;
     width: 200px;
     height: 200px;
-    margin-top: -100px;    /* half of the height, to center it */
-    margin-left: -100px;   /* half of the width, to center it */
-    transform-style: preserve-3d;   /* keep the plates in 3D */
+    margin-top: -100px;    
+    margin-left: -100px;   
+    transform-style: preserve-3d;  
     animation: turnPlates 12s cubic-bezier(0.5, -0.2, 0.5, 1.2) infinite;
 }
 
-/* stop turning while the mouse is over the plates */
 .plate-stage:hover .plate-ring {
     animation-play-state: paused;
 }
 
-/* every plate is placed on top of the others (like the ball example) ... */
 .plate {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    backface-visibility: hidden;          /* hide plates that face away */
+    backface-visibility: hidden;          
     -webkit-backface-visibility: hidden;
 }
 
-/* ... and then turned and pushed out, so the 6 plates form a hexagon.
-   360deg / 6 plates = 60deg between plates.
-   translateZ = how far from the center (half the width / tan(30deg) + a small gap) */
 .plate:nth-child(1) { transform: rotateY(0deg)   translateZ(190px); }
 .plate:nth-child(2) { transform: rotateY(60deg)  translateZ(190px); }
 .plate:nth-child(3) { transform: rotateY(120deg) translateZ(190px); }
@@ -1232,7 +1171,6 @@ footer .copyright {
 .plate:nth-child(5) { transform: rotateY(240deg) translateZ(190px); }
 .plate:nth-child(6) { transform: rotateY(300deg) translateZ(190px); }
 
-/* the photo looks like a round plate */
 .plate img {
     display: block;
     width: 100%;
@@ -1243,13 +1181,12 @@ footer .copyright {
     box-shadow: 0 6px 15px rgba(41, 45, 50, 0.3);
 }
 
-/* the name on the plate */
 .plate-name {
     position: absolute;
     bottom: -12px;
     left: 50%;
     width: 140px;
-    margin-left: -70px;    /* half of its width, to center it */
+    margin-left: -70px;
     padding: 5px 0;
     font-family: Georgia, "Times New Roman", serif;
     font-weight: bold;
@@ -1265,7 +1202,6 @@ footer .copyright {
     color: #56664B;
 }
 
-/* the ring stops on each plate, then turns 60deg to the next one */
 @keyframes turnPlates {
     0%, 3% {
         transform: rotateX(-8deg) rotateY(0deg);
@@ -1290,10 +1226,8 @@ footer .copyright {
     }
 }
 
-
 /* ===================== RESPONSIVE ===================== */
 
-/* Tablet */
 @media (max-width: 1024px) {
     #homeMain,
     #aboutMain,
@@ -1312,14 +1246,11 @@ footer .copyright {
     }
 }
 
-/* Mobile: the two boxes go one under the other */
 @media (max-width: 768px) {
     #homeMain .column {
         width: 100%;
         float: none;
     }
-
-    
 
     #homeMain #leftColumn {
         margin-bottom: 30px;
@@ -1339,7 +1270,6 @@ footer .copyright {
         margin-bottom: 30px;
     }
 
-    /* attractions: photo goes under the text */
     .attraction-text,
     .attraction-photo,
     .attraction:nth-of-type(even) .attraction-text,
@@ -1358,7 +1288,6 @@ footer .copyright {
         height: 240px;
     }
 
-    /* entertainment: sidebar on top, then the articles */
     #events,
     #articles,
     .ent-article .text,
@@ -1377,8 +1306,6 @@ footer .copyright {
         margin-top: 10px;
     }
 
-    /* entertainment hover version: no animation on phones (no mouse),
-       text and photo one under the other, always visible */
     .flip-row {
         height: auto;
         margin-bottom: 30px;
@@ -1393,7 +1320,7 @@ footer .copyright {
     }
 
     .flip-row .flip-photo {
-        position: relative;   /* keeps the label on the photo */
+        position: relative;
         margin-bottom: 15px;
     }
 
@@ -1405,7 +1332,6 @@ footer .copyright {
         display: none;
     }
 
-    /* museums: one card per line (tap the card to turn it) */
     .flip-card {
         flex: 0 0 100%;
     }
@@ -1414,7 +1340,6 @@ footer .copyright {
         padding: 25px;
     }
 
-    /* gallery: one photo per line */
     .gallery-item {
         width: 98%;
     }
@@ -1431,13 +1356,12 @@ footer .copyright {
         display: block;
         margin: 0 auto 10px;
     }
-        /* travel guide: 1 box per line */
+
     .transport-box {
         width: 100%;
     }
 }
 
-/* Small mobile */
 @media (max-width: 480px) {
     header h1 {
         font-size: 1.6rem;
